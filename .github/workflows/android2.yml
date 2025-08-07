@@ -41,10 +41,10 @@ jobs:
       with:
         files: build/test-results/**/*.xml
 
-      #gradle 빌드 실행
-    # - name: Build with Gradle
-    #   run:  |
-    #     yarn install
-    #     cd ./android
-    #     ./gradlew build
+      # gradle 빌드 실행
+    - name: Build with Gradle
+      run:  |
+        yarn install
+        cd ./android
+        ./gradlew build
 
