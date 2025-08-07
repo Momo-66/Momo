@@ -3,9 +3,10 @@ name: Android CI
 on:
   push: #develop branch에 push 할때 실행
     branches: [ "develop" ]
-
+  workflow_dispatch:
   pull_request: #develop branch에 PR을 보낼 때 실행
     branches: [ "develop" ]
+
 
 jobs:
   build:
